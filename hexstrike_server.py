@@ -13283,6 +13283,7 @@ class HTTPTestingFramework:
 
     def __init__(self):
         self.session = requests.Session()
+        self.session.verify = False  # Allow self-signed certs
         self.session.headers.update({
             'User-Agent': 'HexStrike-HTTP-Framework/1.0 (Advanced Security Testing)'
         })
